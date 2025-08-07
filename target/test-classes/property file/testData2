@@ -1,0 +1,23 @@
+appURL : https://demo.vtiger.com/vtigercrm/index.php
+FirstName : Pooja
+LastName : QA
+Company : Google
+Designation : Tester
+
+appURL1 : https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+username : Admin
+password : admin123
+firstname1 : pooja
+middlename2 : QA
+lastname3 : test
+
+tricentisURL : https://demowebshop.tricentis.com/
+EmailID : tester01@vomoto.com
+Password : Abc@12345
+
+JavaScriptAlertURL : https://the-internet.herokuapp.com/javascript_alerts
+JQueryURL : https://jqueryui.com
+
+appURL2:https://erail.in/
+sourceStation : Pune
+destinationStation : Bangalore East
